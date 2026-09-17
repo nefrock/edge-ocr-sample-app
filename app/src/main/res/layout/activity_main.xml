@@ -61,6 +61,14 @@
                 android:text="範囲を指定してOCR" />
 
             <Button
+                android:id="@+id/doc_orientation8_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:width="240dp"
+                android:text="向き自動判定でOCR (45度刻み)" />
+
+            <Button
                 android:id="@+id/detection_filter_button"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"

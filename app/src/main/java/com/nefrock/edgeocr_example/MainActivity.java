@@ -20,6 +20,7 @@ import com.nefrock.edgeocr.EdgeVisionAPI;
 import com.nefrock.edgeocr.License;
 import com.nefrock.edgeocr.Model;
 import com.nefrock.edgeocr.ModelSettings;
+import com.nefrock.edgeocr.OrientationSettings;
 import com.nefrock.edgeocr.NefrockLicenseAPI;
 
 import com.nefrock.edgeocr_example.barcode.BarcodeScannerActivity;
@@ -67,6 +68,20 @@ import java.util.Collections;
         findViewById(R.id.free_ocr_button).setOnClickListener(view -> {
             Intent intent = new Intent(getApplication(), CropTextScannerActivity.class);
             loadModelAndStartActivity(intent, "model-d320x320");
+        });
+
+        findViewById(R.id.doc_orientation8_button).setOnClickListener(view -> {
+            Intent intent = new Intent(getApplication(), CameraOverlayTextScannerActivity.class);
+            ModelSettings modelSettings = new ModelSettings();
+            OrientationSettings orientation = modelSettings.getOrientationSettings();
+            orientation.setAutoDetect(true);
+            orientation.setNToConfirm(2);
+            orientation.setCheckAfterFrames(1);
+            modelSettings.setOrientationSettings(orientation);
+            // 正方モデルを使う。8クラス版は45度刻みを返すため、非正方モデルだと
+            // 内接クロップでモデルに渡る領域が 0.53 倍まで落ちる（正方なら 0.71 倍）。
+            // 45度の読み取り自体を見たいので、解像度の不利が小さいほうを選ぶ。
+            loadModelAndStartActivity(intent, "model-d320x320_with_orientation", modelSettings);
         });
 
         findViewById(R.id.detection_filter_button).setOnClickListener(view -> {

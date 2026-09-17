@@ -104,7 +104,7 @@ loadScripts(document, 'script');</script>
 <section class="method-summary" id="method-summary">
 <h2>Method Summary</h2>
 <div id="method-summary-table">
-<div class="table-tabs" role="tablist" aria-orientation="horizontal"><button id="method-summary-table-tab0" role="tab" aria-selected="true" aria-controls="method-summary-table.tabpanel" tabindex="0" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table', 3)" class="active-table-tab">All Methods</button><button id="method-summary-table-tab2" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab2', 3)" class="table-tab">Instance Methods</button><button id="method-summary-table-tab3" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab3', 3)" class="table-tab">Abstract Methods</button><button id="method-summary-table-tab6" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab6', 3)" class="table-tab">Deprecated Methods</button></div>
+<div class="table-tabs" role="tablist" aria-orientation="horizontal"><button id="method-summary-table-tab0" role="tab" aria-selected="true" aria-controls="method-summary-table.tabpanel" tabindex="0" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table', 3)" class="active-table-tab">All Methods</button><button id="method-summary-table-tab1" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab1', 3)" class="table-tab">Static Methods</button><button id="method-summary-table-tab2" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab2', 3)" class="table-tab">Instance Methods</button><button id="method-summary-table-tab3" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab3', 3)" class="table-tab">Abstract Methods</button><button id="method-summary-table-tab6" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab6', 3)" class="table-tab">Deprecated Methods</button></div>
 <div id="method-summary-table.tabpanel" role="tabpanel" aria-labelledby="method-summary-table-tab0">
 <div class="summary-table three-column-summary">
 <div class="table-header col-first">Modifier and Type</div>
@@ -153,9 +153,18 @@ loadScripts(document, 'script');</script>
  <a href="#isActivated()"><code>isActivated()</code></a>を使用し、必要に応じて例外をキャッチしてください。</div>
 </div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>com.google.common.util.concurrent.ListenableFuture&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Void.html" title="class or interface in java.lang" class="external-link">Void</a>&gt;</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#resetLicense()" class="member-name-link">resetLicense</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab1"><code>static <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab1"><code><a href="#queryDeviceId()" class="member-name-link">queryDeviceId</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab1">
+<div class="block">ライセンスAPIを初期化せずに端末IDを取得します。
+ 共有されているライセンスキー・認証方式・保存先を変更しません。
+
+ 既存のインスタンスメソッド getDeviceId() を static に変更すると、
+ 利用側のソース互換性・バイナリ互換性が失われるため、別名で追加しています。</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>com.google.common.util.concurrent.ListenableFuture&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Void.html" title="class or interface in java.lang" class="external-link">Void</a>&gt;</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#resetLicense()" class="member-name-link">resetLicense</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
 <div class="block">デバイス上のライセンス認証をリセットします。
 
  デバイスに保存されているライセンス情報が削除されますが、サーバー側の登録は解除されません。</div>
@@ -174,6 +183,24 @@ loadScripts(document, 'script');</script>
 <section class="method-details" id="method-detail">
 <h2>Method Details</h2>
 <ul class="member-list">
+<li>
+<section class="detail" id="queryDeviceId()">
+<h3>queryDeviceId</h3>
+<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">queryDeviceId</span>()
+                     throws <span class="exceptions"><a href="EdgeError.html" title="class in com.nefrock.edgeocr">EdgeError</a></span></div>
+<div class="block">ライセンスAPIを初期化せずに端末IDを取得します。
+ 共有されているライセンスキー・認証方式・保存先を変更しません。
+
+ 既存のインスタンスメソッド getDeviceId() を static に変更すると、
+ 利用側のソース互換性・バイナリ互換性が失われるため、別名で追加しています。</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>デバイスID</dd>
+<dt>Throws:</dt>
+<dd><code><a href="EdgeError.html" title="class in com.nefrock.edgeocr">EdgeError</a></code> - 端末IDの取得に失敗した場合</dd>
+</dl>
+</section>
+</li>
 <li>
 <section class="detail" id="activate(com.nefrock.edgeocr.ActivationCallback,com.nefrock.edgeocr.ActivationErrorCallback)">
 <h3>activate</h3>
@@ -248,11 +275,14 @@ loadScripts(document, 'script');</script>
 <li>
 <section class="detail" id="getDeviceId()">
 <h3>getDeviceId</h3>
-<div class="member-signature"><span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">getDeviceId</span>()</div>
+<div class="member-signature"><span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">getDeviceId</span>()
+            throws <span class="exceptions"><a href="EdgeError.html" title="class in com.nefrock.edgeocr">EdgeError</a></span></div>
 <div class="block">APIの認証で端末識別に用いているデバイスIDを返します。</div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>デバイスID</dd>
+<dt>Throws:</dt>
+<dd><code><a href="EdgeError.html" title="class in com.nefrock.edgeocr">EdgeError</a></code> - デバイスIDの取得に失敗した場合</dd>
 </dl>
 </section>
 </li>

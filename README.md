@@ -55,6 +55,7 @@ api = new EdgeVisionAPI.Builder(this).fromAssets("models").build();
 - [最もシンプルな例](./docs/simple-text.md)
 - [OCR結果を画面に表示する](./docs/boxesoverlay.md)
 - [範囲を指定してOCR](./docs/crop.md)
+- [向きを自動判定してOCR](./docs/doc-orientation.md)
 - [テキスト範囲の検出時にフィルタを行う](./docs/detectionfilter.md)
 - [textの複数回読み取りで精度を上げる](./docs/ntimes-scan.md)
 - [バーコードスキャン](./docs/barcode.md)

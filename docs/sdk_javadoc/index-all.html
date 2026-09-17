@@ -634,12 +634,18 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">解析にかかった時間を返します。</div>
 </dd>
+<dt><a href="com/nefrock/edgeocr/ScanResult.html#getAppliedPostCropRotation()" class="member-name-link">getAppliedPostCropRotation()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/ScanResult.html" title="class in com.nefrock.edgeocr">ScanResult</a></dt>
+<dd>
+<div class="block">このフレームでクロップ後に適用された回転を返します。</div>
+</dd>
 <dt><a href="com/nefrock/edgeocr/ModelSettings.html#getAreaThreshold()" class="member-name-link">getAreaThreshold()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/ModelSettings.html" title="class in com.nefrock.edgeocr">ModelSettings</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="com/nefrock/edgeocr/ModelInformation.html#getAspectRatio()" class="member-name-link">getAspectRatio()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/ModelInformation.html" title="class in com.nefrock.edgeocr">ModelInformation</a></dt>
 <dd>
 <div class="block">モデルのアスペクト比を返します。</div>
 </dd>
+<dt><a href="com/nefrock/edgeocr/OrientationSettings.html#getAutoDetect()" class="member-name-link">getAutoDetect()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/OrientationSettings.html" title="class in com.nefrock.edgeocr">OrientationSettings</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="com/nefrock/edgeocr/CropDetectionFilter.html#getBarcodeCrops()" class="member-name-link">getBarcodeCrops()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/CropDetectionFilter.html" title="class in com.nefrock.edgeocr">CropDetectionFilter</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="com/nefrock/edgeocr/CropDetectionFilter.html#getBarcodeCropSpecs()" class="member-name-link">getBarcodeCropSpecs()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/CropDetectionFilter.html" title="class in com.nefrock.edgeocr">CropDetectionFilter</a></dt>
@@ -667,7 +673,9 @@ loadScripts(document, 'script');</script>
 <div class="block">検出された文字列のバウンディングボックスを取得します。
  バウンディングボックスの座標は入力画像の左上を原点とした相対座標系になります。
  <a href="com/nefrock/edgeocr/ScanOptions.html" title="class in com.nefrock.edgeocr"><code>ScanOptions</code></a>において、<a href="com/nefrock/edgeocr/CropRect.html" title="class in com.nefrock.edgeocr"><code>CropRect</code></a>が指定されている場合でも、バウンディングボックスの座標は元画像の左上を原点とした相対座標系になります。
- 上記の「元画像」とは、ViewPortの適応後の（画面に見えている）画像を指します。</div>
+ 上記の「元画像」とは、ViewPortの適応後の（画面に見えている）画像を指します。
+ <a href="com/nefrock/edgeocr/ModelSettings.html" title="class in com.nefrock.edgeocr"><code>ModelSettings</code></a>の<a href="com/nefrock/edgeocr/OrientationSettings.html" title="class in com.nefrock.edgeocr"><code>OrientationSettings</code></a>でモデル入力を回転させている場合でも、
+ その回転はSDK内部で打ち消されるため、座標は上記のとおり画面に見えている画像の座標系で返ります。</div>
 </dd>
 <dt><a href="com/nefrock/edgeocr/AdvancedBarcodeRecognizerSettings.html#getCandidateThreshold()" class="member-name-link">getCandidateThreshold()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/AdvancedBarcodeRecognizerSettings.html" title="class in com.nefrock.edgeocr">AdvancedBarcodeRecognizerSettings</a></dt>
 <dd>
@@ -680,6 +688,8 @@ loadScripts(document, 'script');</script>
  <a href="com/nefrock/edgeocr/Encoding.html#BINARY"><code>Encoding.BINARY</code></a>または<a href="com/nefrock/edgeocr/Encoding.html#Unknown"><code>Encoding.Unknown</code></a>の場合は null が返ります。</div>
 </dd>
 <dt><a href="com/nefrock/edgeocr/ModelSettings.html#getCheckAfterFrames()" class="member-name-link">getCheckAfterFrames()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/ModelSettings.html" title="class in com.nefrock.edgeocr">ModelSettings</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="com/nefrock/edgeocr/OrientationSettings.html#getCheckAfterFrames()" class="member-name-link">getCheckAfterFrames()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/OrientationSettings.html" title="class in com.nefrock.edgeocr">OrientationSettings</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="com/nefrock/edgeocr/CropDetectionFilter.html#getCombineHorizontal()" class="member-name-link">getCombineHorizontal()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/CropDetectionFilter.html" title="class in com.nefrock.edgeocr">CropDetectionFilter</a></dt>
 <dd>&nbsp;</dd>
@@ -767,10 +777,14 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">エラーコードを返します。</div>
 </dd>
+<dt><a href="com/nefrock/edgeocr/OrientationSettings.html#getExecutionSettings()" class="member-name-link">getExecutionSettings()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/OrientationSettings.html" title="class in com.nefrock.edgeocr">OrientationSettings</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="com/nefrock/edgeocr/License.html#getExpirationDate()" class="member-name-link">getExpirationDate()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/License.html" title="class in com.nefrock.edgeocr">License</a></dt>
 <dd>
 <div class="block">ライセンスの有効期限を取得します。</div>
 </dd>
+<dt><a href="com/nefrock/edgeocr/OrientationSettings.html#getFixedRotation()" class="member-name-link">getFixedRotation()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/OrientationSettings.html" title="class in com.nefrock.edgeocr">OrientationSettings</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="com/nefrock/edgeocr/ScanOptions.html#getFlipHorizontal()" class="member-name-link">getFlipHorizontal()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/ScanOptions.html" title="class in com.nefrock.edgeocr">ScanOptions</a></dt>
 <dd>
 <div class="block">画像を水平方向に反転するかどうかを返します。</div>
@@ -805,10 +819,18 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="com/nefrock/edgeocr/ExecutionSettings.html#getNThreads()" class="member-name-link">getNThreads()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/ExecutionSettings.html" title="class in com.nefrock.edgeocr">ExecutionSettings</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="com/nefrock/edgeocr/OrientationSettings.html#getNToConfirm()" class="member-name-link">getNToConfirm()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/OrientationSettings.html" title="class in com.nefrock.edgeocr">OrientationSettings</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="com/nefrock/edgeocr/ModelSettings.html#getOrientationSettings()" class="member-name-link">getOrientationSettings()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/ModelSettings.html" title="class in com.nefrock.edgeocr">ModelSettings</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="com/nefrock/edgeocr/ModelSettings.html#getParallelBarcodeRecognizers()" class="member-name-link">getParallelBarcodeRecognizers()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/ModelSettings.html" title="class in com.nefrock.edgeocr">ModelSettings</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="com/nefrock/edgeocr/ModelSettings.html#getParallelTextRecognizers()" class="member-name-link">getParallelTextRecognizers()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/ModelSettings.html" title="class in com.nefrock.edgeocr">ModelSettings</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="com/nefrock/edgeocr/ScanOptions.html#getPostCropRotation()" class="member-name-link">getPostCropRotation()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/ScanOptions.html" title="class in com.nefrock.edgeocr">ScanOptions</a></dt>
+<dd>
+<div class="block">設定したクロップ後の追加回転を返します。設定していない場合は、nullを返します。</div>
+</dd>
 <dt><a href="com/nefrock/edgeocr/DBTextDetectorSettings.html#getPostProcessing()" class="member-name-link">getPostProcessing()</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/DBTextDetectorSettings.html" title="class in com.nefrock.edgeocr">DBTextDetectorSettings</a></dt>
 <dd>
 <div class="block">内部使用（実験的）</div>
@@ -1202,6 +1224,14 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">オープニング・クロージング</div>
 </dd>
+<dt><a href="com/nefrock/edgeocr/OrientationSettings.html" class="type-name-link" title="class in com.nefrock.edgeocr">OrientationSettings</a> - Class in <a href="com/nefrock/edgeocr/package-summary.html">com.nefrock.edgeocr</a></dt>
+<dd>
+<div class="block">ドキュメントの向きに関する設定を表す構造体</div>
+</dd>
+<dt><a href="com/nefrock/edgeocr/OrientationSettings.html#%3Cinit%3E(com.nefrock.edgeocr.Rotation,boolean,int,int,com.nefrock.edgeocr.ExecutionSettings)" class="member-name-link">OrientationSettings(Rotation, boolean, int, int, ExecutionSettings)</a> - Constructor for class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/OrientationSettings.html" title="class in com.nefrock.edgeocr">OrientationSettings</a></dt>
+<dd>
+<div class="block">ドキュメントの向きの設定を初期化する</div>
+</dd>
 </dl>
 <h2 class="title" id="I:P">P</h2>
 <dl class="index">
@@ -1219,6 +1249,14 @@ loadScripts(document, 'script');</script>
 <dt><a href="com/nefrock/edgeocr/BarcodeFormat.html#QRCode" class="member-name-link">QRCode</a> - Enum constant in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/BarcodeFormat.html" title="enum class in com.nefrock.edgeocr">BarcodeFormat</a></dt>
 <dd>
 <div class="block">QR コード</div>
+</dd>
+<dt><a href="com/nefrock/edgeocr/NefrockLicenseAPI.html#queryDeviceId()" class="member-name-link">queryDeviceId()</a> - Static method in interface com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/NefrockLicenseAPI.html" title="interface in com.nefrock.edgeocr">NefrockLicenseAPI</a></dt>
+<dd>
+<div class="block">ライセンスAPIを初期化せずに端末IDを取得します。
+ 共有されているライセンスキー・認証方式・保存先を変更しません。
+
+ 既存のインスタンスメソッド getDeviceId() を static に変更すると、
+ 利用側のソース互換性・バイナリ互換性が失われるため、別名で追加しています。</div>
 </dd>
 </dl>
 <h2 class="title" id="I:R">R</h2>
@@ -1269,13 +1307,29 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">0 度回転</div>
 </dd>
+<dt><a href="com/nefrock/edgeocr/Rotation.html#Rotate135" class="member-name-link">Rotate135</a> - Enum constant in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/Rotation.html" title="enum class in com.nefrock.edgeocr">Rotation</a></dt>
+<dd>
+<div class="block">135 度回転（後段回転のみ）</div>
+</dd>
 <dt><a href="com/nefrock/edgeocr/Rotation.html#Rotate180" class="member-name-link">Rotate180</a> - Enum constant in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/Rotation.html" title="enum class in com.nefrock.edgeocr">Rotation</a></dt>
 <dd>
 <div class="block">180 度回転</div>
 </dd>
+<dt><a href="com/nefrock/edgeocr/Rotation.html#Rotate225" class="member-name-link">Rotate225</a> - Enum constant in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/Rotation.html" title="enum class in com.nefrock.edgeocr">Rotation</a></dt>
+<dd>
+<div class="block">225 度回転（後段回転のみ）</div>
+</dd>
 <dt><a href="com/nefrock/edgeocr/Rotation.html#Rotate270" class="member-name-link">Rotate270</a> - Enum constant in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/Rotation.html" title="enum class in com.nefrock.edgeocr">Rotation</a></dt>
 <dd>
 <div class="block">270 度回転</div>
+</dd>
+<dt><a href="com/nefrock/edgeocr/Rotation.html#Rotate315" class="member-name-link">Rotate315</a> - Enum constant in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/Rotation.html" title="enum class in com.nefrock.edgeocr">Rotation</a></dt>
+<dd>
+<div class="block">315 度回転（後段回転のみ）</div>
+</dd>
+<dt><a href="com/nefrock/edgeocr/Rotation.html#Rotate45" class="member-name-link">Rotate45</a> - Enum constant in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/Rotation.html" title="enum class in com.nefrock.edgeocr">Rotation</a></dt>
+<dd>
+<div class="block">45 度回転（後段回転のみ）</div>
 </dd>
 <dt><a href="com/nefrock/edgeocr/Rotation.html#Rotate90" class="member-name-link">Rotate90</a> - Enum constant in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/Rotation.html" title="enum class in com.nefrock.edgeocr">Rotation</a></dt>
 <dd>
@@ -1428,6 +1482,12 @@ loadScripts(document, 'script');</script>
 <div class="block">画面に表示する読み取り範囲をアスペクト比から設定する
  クロップを行わない場合の読み取り範囲の表示に使用する</div>
 </dd>
+<dt><a href="com/nefrock/edgeocr/OrientationSettings.html#setAutoDetect(boolean)" class="member-name-link">setAutoDetect(boolean)</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/OrientationSettings.html" title="class in com.nefrock.edgeocr">OrientationSettings</a></dt>
+<dd>
+<div class="block">向き判定モデルに角度を任せるかどうかを設定する。
+ true にする場合、ロードするモデルが向き判定モデルを参照している必要があります。
+ 参照していないモデルで true にするとモデルのロードに失敗します。</div>
+</dd>
 <dt><a href="com/nefrock/edgeocr/CropDetectionFilter.html#setBarcodeCrops(java.util.List)" class="member-name-link">setBarcodeCrops(List&lt;RectF&gt;)</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/CropDetectionFilter.html" title="class in com.nefrock.edgeocr">CropDetectionFilter</a></dt>
 <dd>
 <div class="block">バーコードの検出範囲を設定する</div>
@@ -1479,6 +1539,11 @@ loadScripts(document, 'script');</script>
 <dt><a href="com/nefrock/edgeocr/ModelSettings.html#setCheckAfterFrames(int)" class="member-name-link">setCheckAfterFrames(int)</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/ModelSettings.html" title="class in com.nefrock.edgeocr">ModelSettings</a></dt>
 <dd>
 <div class="block">確定された結果を再度確認するまでのフレーム数を設定する</div>
+</dd>
+<dt><a href="com/nefrock/edgeocr/OrientationSettings.html#setCheckAfterFrames(int)" class="member-name-link">setCheckAfterFrames(int)</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/OrientationSettings.html" title="class in com.nefrock.edgeocr">OrientationSettings</a></dt>
+<dd>
+<div class="block">向き判定を実行する間隔（フレーム数）を設定する。
+ 間のフレームでは直前の判定結果を再利用します。</div>
 </dd>
 <dt><a href="com/nefrock/edgeocr/CropDetectionFilter.html#setCombineHorizontal(boolean)" class="member-name-link">setCombineHorizontal(boolean)</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/CropDetectionFilter.html" title="class in com.nefrock.edgeocr">CropDetectionFilter</a></dt>
 <dd>
@@ -1560,6 +1625,16 @@ loadScripts(document, 'script');</script>
  falseにすると、<a href="com/nefrock/edgeocr/EdgeVisionAPI.html#scan(android.graphics.Bitmap)"><code>EdgeVisionAPI.scan(ScanSettings)</code></a>から一致度の一番高い
  パターンが返却される。多少の誤りをマスターデータ等との比較によって訂正できる場合などに有用。</div>
 </dd>
+<dt><a href="com/nefrock/edgeocr/OrientationSettings.html#setExecutionSettings(com.nefrock.edgeocr.ExecutionSettings)" class="member-name-link">setExecutionSettings(ExecutionSettings)</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/OrientationSettings.html" title="class in com.nefrock.edgeocr">OrientationSettings</a></dt>
+<dd>
+<div class="block">向き判定モデルの実行設定を設定する。
+ 既定は CPU です。向き判定モデルは小さいため、GPUデリゲートの初期化コストの方が
+ 推論時間の短縮を上回ります。</div>
+</dd>
+<dt><a href="com/nefrock/edgeocr/OrientationSettings.html#setFixedRotation(com.nefrock.edgeocr.Rotation)" class="member-name-link">setFixedRotation(Rotation)</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/OrientationSettings.html" title="class in com.nefrock.edgeocr">OrientationSettings</a></dt>
+<dd>
+<div class="block">自動判定が無効なときに適用される回転角度を設定する</div>
+</dd>
 <dt><a href="com/nefrock/edgeocr/ScanOptions.html#setFlipHorizontal(boolean)" class="member-name-link">setFlipHorizontal(boolean)</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/ScanOptions.html" title="class in com.nefrock.edgeocr">ScanOptions</a></dt>
 <dd>
 <div class="block">画像を水平方向に反転するかどうかを設定します。</div>
@@ -1597,6 +1672,17 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">モデルの実行に使用するスレッド数を設定する</div>
 </dd>
+<dt><a href="com/nefrock/edgeocr/OrientationSettings.html#setNToConfirm(int)" class="member-name-link">setNToConfirm(int)</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/OrientationSettings.html" title="class in com.nefrock.edgeocr">OrientationSettings</a></dt>
+<dd>
+<div class="block">新しい向きを採用するまでに連続で一致する必要があるフレーム数を設定する。
+ 1 にすると判定結果を毎回そのまま採用します。値を大きくすると反応が遅くなる
+ 代わりに安定します。判定が1フレームだけ揺れると認識結果と検出枠が飛ぶため、
+ 既定では 1 より大きい値を使っています。</div>
+</dd>
+<dt><a href="com/nefrock/edgeocr/ModelSettings.html#setOrientationSettings(com.nefrock.edgeocr.OrientationSettings)" class="member-name-link">setOrientationSettings(OrientationSettings)</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/ModelSettings.html" title="class in com.nefrock.edgeocr">ModelSettings</a></dt>
+<dd>
+<div class="block">ドキュメントの向きに関する設定を設定する</div>
+</dd>
 <dt><a href="com/nefrock/edgeocr/ModelSettings.html#setParallelBarcodeRecognizers(int)" class="member-name-link">setParallelBarcodeRecognizers(int)</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/ModelSettings.html" title="class in com.nefrock.edgeocr">ModelSettings</a></dt>
 <dd>
 <div class="block">バーコード認識モデルの並列実行数を設定する</div>
@@ -1604,6 +1690,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="com/nefrock/edgeocr/ModelSettings.html#setParallelTextRecognizers(int)" class="member-name-link">setParallelTextRecognizers(int)</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/ModelSettings.html" title="class in com.nefrock.edgeocr">ModelSettings</a></dt>
 <dd>
 <div class="block">文字認識モデルの並列実行数を設定する</div>
+</dd>
+<dt><a href="com/nefrock/edgeocr/ScanOptions.html#setPostCropRotation(com.nefrock.edgeocr.Rotation)" class="member-name-link">setPostCropRotation(Rotation)</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/ScanOptions.html" title="class in com.nefrock.edgeocr">ScanOptions</a></dt>
+<dd>
+<div class="block">クロップ後にモデル入力へ適用する追加回転を設定します。</div>
 </dd>
 <dt><a href="com/nefrock/edgeocr/DBTextDetectorSettings.html#setPostProcessing(com.nefrock.edgeocr.DBPostProcessing)" class="member-name-link">setPostProcessing(DBPostProcessing)</a> - Method in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/DBTextDetectorSettings.html" title="class in com.nefrock.edgeocr">DBTextDetectorSettings</a></dt>
 <dd>

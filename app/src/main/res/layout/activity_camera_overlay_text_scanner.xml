@@ -18,6 +18,20 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
+    <!-- 適用された後段回転の表示。自動向き判定の挙動を実機で追うために置いている。 -->
+    <TextView
+        android:id="@+id/rotation_label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#99000000"
+        android:padding="8dp"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:text="回転: -"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
     <com.nefrock.edgeocr.ui.CameraOverlay
         android:id="@+id/camera_overlay"
         android:layout_width="0dp"

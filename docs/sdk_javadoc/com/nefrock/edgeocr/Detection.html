@@ -103,7 +103,9 @@ loadScripts(document, 'script');</script>
 <div class="block">検出された文字列のバウンディングボックスを取得します。
  バウンディングボックスの座標は入力画像の左上を原点とした相対座標系になります。
  <a href="ScanOptions.html" title="class in com.nefrock.edgeocr"><code>ScanOptions</code></a>において、<a href="CropRect.html" title="class in com.nefrock.edgeocr"><code>CropRect</code></a>が指定されている場合でも、バウンディングボックスの座標は元画像の左上を原点とした相対座標系になります。
- 上記の「元画像」とは、ViewPortの適応後の（画面に見えている）画像を指します。</div>
+ 上記の「元画像」とは、ViewPortの適応後の（画面に見えている）画像を指します。
+ <a href="ModelSettings.html" title="class in com.nefrock.edgeocr"><code>ModelSettings</code></a>の<a href="OrientationSettings.html" title="class in com.nefrock.edgeocr"><code>OrientationSettings</code></a>でモデル入力を回転させている場合でも、
+ その回転はSDK内部で打ち消されるため、座標は上記のとおり画面に見えている画像の座標系で返ります。</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>int</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getCropIndex()" class="member-name-link">getCropIndex</a>()</code></div>
@@ -152,7 +154,9 @@ loadScripts(document, 'script');</script>
 <div class="block">検出された文字列のバウンディングボックスを取得します。
  バウンディングボックスの座標は入力画像の左上を原点とした相対座標系になります。
  <a href="ScanOptions.html" title="class in com.nefrock.edgeocr"><code>ScanOptions</code></a>において、<a href="CropRect.html" title="class in com.nefrock.edgeocr"><code>CropRect</code></a>が指定されている場合でも、バウンディングボックスの座標は元画像の左上を原点とした相対座標系になります。
- 上記の「元画像」とは、ViewPortの適応後の（画面に見えている）画像を指します。</div>
+ 上記の「元画像」とは、ViewPortの適応後の（画面に見えている）画像を指します。
+ <a href="ModelSettings.html" title="class in com.nefrock.edgeocr"><code>ModelSettings</code></a>の<a href="OrientationSettings.html" title="class in com.nefrock.edgeocr"><code>OrientationSettings</code></a>でモデル入力を回転させている場合でも、
+ その回転はSDK内部で打ち消されるため、座標は上記のとおり画面に見えている画像の座標系で返ります。</div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>バウンディングボックス</dd>

@@ -6,6 +6,7 @@ import android.os.Bundle;
 import android.util.Log;
 import android.util.Rational;
 import android.util.Size;
+import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.annotation.NonNull;
@@ -27,6 +28,7 @@ import com.nefrock.edgeocr.Detection;
 import com.nefrock.edgeocr.EdgeError;
 import com.nefrock.edgeocr.EdgeVisionAPI;
 import com.nefrock.edgeocr.ScanOptions;
+import com.nefrock.edgeocr.Rotation;
 import com.nefrock.edgeocr.ScanResult;
 import com.nefrock.edgeocr.ui.CameraOverlay;
 
@@ -44,6 +46,36 @@ public class CameraOverlayTextScannerActivity extends AppCompatActivity {
 
     private EdgeVisionAPI api = null;
     private CameraOverlay cameraOverlay;
+
+
+    // 適用された後段回転を画面上部に出す。
+    //
+    // 自動向き判定は nToConfirm フレーム連続で同じ判定が出るまで角度を切り替えない
+    // ため、判定が揺れているときは「切り替わらない」という形で現れる。値が往復して
+    // いるのか張り付いているのかは、外から見ただけでは区別できない。切り替わった
+    // 回数と直前の角度を並べて出すことで、そこを見えるようにしている。
+    private Rotation lastShownRotation = null;
+    private int rotationSwitches = 0;
+
+    private void showAppliedRotation(ScanResult scanResult, int nBoxes) {
+        Rotation applied = scanResult.getAppliedPostCropRotation();
+        if (lastShownRotation != null && applied != lastShownRotation) {
+            rotationSwitches++;
+        }
+        Rotation previous = lastShownRotation;
+        lastShownRotation = applied;
+        String text = "回転: " + applied.name().replace("Rotate", "") + "度"
+                + "   切替: " + rotationSwitches + "回"
+                + "   検出: " + nBoxes;
+        if (previous != null && applied != previous) {
+            text += "   (前: " + previous.name().replace("Rotate", "") + "度)";
+        }
+        final String label = text;
+        runOnUiThread(() -> {
+            TextView view = findViewById(R.id.rotation_label);
+            if (view != null) view.setText(label);
+        });
+    }
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -125,6 +157,7 @@ public class CameraOverlayTextScannerActivity extends AppCompatActivity {
                     ScanResult scanResult = api.scan(image);
                     List<Detection> detections = scanResult.getDetections();
                     cameraOverlay.setBoxes(detections);
+                    showAppliedRotation(scanResult, detections.size());
                 } catch (EdgeError e) {
                     Log.e("EdgeOCRExample", "[startCamera] Failed to analyze image", e);
                 } finally {
