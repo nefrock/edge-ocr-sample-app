@@ -91,14 +91,19 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-first">Modifier and Type</div>
 <div class="table-header col-second">Field</div>
 <div class="table-header col-last">Description</div>
-<div class="col-first even-row-color"><code>android.graphics.RectF</code></div>
-<div class="col-second even-row-color"><code><a href="#rect" class="member-name-link">rect</a></code></div>
+<div class="col-first even-row-color"><code><a href="RoiMatchMode.html" title="enum class in com.nefrock.edgeocr">RoiMatchMode</a></code></div>
+<div class="col-second even-row-color"><code><a href="#matchMode" class="member-name-link">matchMode</a></code></div>
 <div class="col-last even-row-color">
+<div class="block">範囲に対する検出の選び方</div>
+</div>
+<div class="col-first odd-row-color"><code>android.graphics.RectF</code></div>
+<div class="col-second odd-row-color"><code><a href="#rect" class="member-name-link">rect</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">範囲</div>
 </div>
-<div class="col-first odd-row-color"><code>boolean</code></div>
-<div class="col-second odd-row-color"><code><a href="#returnMultiple" class="member-name-link">returnMultiple</a></code></div>
-<div class="col-last odd-row-color">
+<div class="col-first even-row-color"><code>boolean</code></div>
+<div class="col-second even-row-color"><code><a href="#returnMultiple" class="member-name-link">returnMultiple</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">複数検出を返すかどうか</div>
 </div>
 </div>
@@ -115,6 +120,12 @@ loadScripts(document, 'script');</script>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(android.graphics.RectF,boolean)" class="member-name-link">CropSpec</a><wbr>(android.graphics.RectF&nbsp;rect,
  boolean&nbsp;returnMultiple)</code></div>
 <div class="col-last even-row-color">
+<div class="block">コンストラクタ</div>
+</div>
+<div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(android.graphics.RectF,boolean,com.nefrock.edgeocr.RoiMatchMode)" class="member-name-link">CropSpec</a><wbr>(android.graphics.RectF&nbsp;rect,
+ boolean&nbsp;returnMultiple,
+ <a href="RoiMatchMode.html" title="enum class in com.nefrock.edgeocr">RoiMatchMode</a>&nbsp;matchMode)</code></div>
+<div class="col-last odd-row-color">
 <div class="block">コンストラクタ</div>
 </div>
 </div>
@@ -152,6 +163,13 @@ loadScripts(document, 'script');</script>
 <div class="block">複数検出を返すかどうか</div>
 </section>
 </li>
+<li>
+<section class="detail" id="matchMode">
+<h3>matchMode</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="RoiMatchMode.html" title="enum class in com.nefrock.edgeocr">RoiMatchMode</a></span>&nbsp;<span class="element-name">matchMode</span></div>
+<div class="block">範囲に対する検出の選び方</div>
+</section>
+</li>
 </ul>
 </section>
 </li>
@@ -170,6 +188,22 @@ loadScripts(document, 'script');</script>
 <dt>Parameters:</dt>
 <dd><code>rect</code> - 範囲</dd>
 <dd><code>returnMultiple</code> - 複数検出を返すかどうか</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="&lt;init&gt;(android.graphics.RectF,boolean,com.nefrock.edgeocr.RoiMatchMode)">
+<h3>CropSpec</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">CropSpec</span><wbr><span class="parameters">(android.graphics.RectF&nbsp;rect,
+ boolean&nbsp;returnMultiple,
+ @NonNull
+ <a href="RoiMatchMode.html" title="enum class in com.nefrock.edgeocr">RoiMatchMode</a>&nbsp;matchMode)</span></div>
+<div class="block">コンストラクタ</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>rect</code> - 範囲</dd>
+<dd><code>returnMultiple</code> - 複数検出を返すかどうか</dd>
+<dd><code>matchMode</code> - 範囲に対する検出の選び方</dd>
 </dl>
 </section>
 </li>

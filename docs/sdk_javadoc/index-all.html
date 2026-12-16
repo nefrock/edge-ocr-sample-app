@@ -235,6 +235,12 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">コンストラクタ</div>
 </dd>
+<dt><a href="com/nefrock/edgeocr/RoiMatchMode.html#CENTER_INSIDE" class="member-name-link">CENTER_INSIDE</a> - Enum constant in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/RoiMatchMode.html" title="enum class in com.nefrock.edgeocr">RoiMatchMode</a></dt>
+<dd>
+<div class="block">元の検出の中心が範囲内にある場合だけ候補にする。
+ 隣の範囲にはみ出した検出を巻き込まないために使う。
+ 判定は <code>left &lt;= x &lt; right</code> かつ <code>top &lt;= y &lt; bottom</code>。</div>
+</dd>
 <dt><a href="com/nefrock/edgeocr/BarcodeFormat.html#Codabar" class="member-name-link">Codabar</a> - Enum constant in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/BarcodeFormat.html" title="enum class in com.nefrock.edgeocr">BarcodeFormat</a></dt>
 <dd>
 <div class="block">Codabar バーコード</div>
@@ -329,6 +335,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="com/nefrock/edgeocr/CropRect.html#%3Cinit%3E(java.lang.Float,java.lang.Float,java.lang.Float,java.lang.Float)" class="member-name-link">CropRect(Float, Float, Float, Float)</a> - Constructor for class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/CropRect.html" title="class in com.nefrock.edgeocr">CropRect</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="com/nefrock/edgeocr/CropDetectionFilter.CropSpec.html#%3Cinit%3E(android.graphics.RectF,boolean)" class="member-name-link">CropSpec(RectF, boolean)</a> - Constructor for class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/CropDetectionFilter.CropSpec.html" title="class in com.nefrock.edgeocr">CropDetectionFilter.CropSpec</a></dt>
+<dd>
+<div class="block">コンストラクタ</div>
+</dd>
+<dt><a href="com/nefrock/edgeocr/CropDetectionFilter.CropSpec.html#%3Cinit%3E(android.graphics.RectF,boolean,com.nefrock.edgeocr.RoiMatchMode)" class="member-name-link">CropSpec(RectF, boolean, RoiMatchMode)</a> - Constructor for class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/CropDetectionFilter.CropSpec.html" title="class in com.nefrock.edgeocr">CropDetectionFilter.CropSpec</a></dt>
 <dd>
 <div class="block">コンストラクタ</div>
 </dd>
@@ -988,6 +998,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">元画像の幅（ピクセル）。「元画像」とは、ViewPortの適応後の（画面に見えている）画像を指します。</div>
 </dd>
+<dt><a href="com/nefrock/edgeocr/RoiMatchMode.html#INTERSECTS" class="member-name-link">INTERSECTS</a> - Enum constant in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/RoiMatchMode.html" title="enum class in com.nefrock.edgeocr">RoiMatchMode</a></dt>
+<dd>
+<div class="block">範囲と重なる検出をすべて候補にする（従来の動作で、デフォルト）</div>
+</dd>
 <dt><a href="com/nefrock/edgeocr/NefrockLicenseAPI.html#isActivated()" class="member-name-link">isActivated()</a> - Method in interface com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/NefrockLicenseAPI.html" title="interface in com.nefrock.edgeocr">NefrockLicenseAPI</a></dt>
 <dd>
 <div class="block">ライセンス認証が完了しているかどうかを返します。</div>
@@ -1117,6 +1131,10 @@ loadScripts(document, 'script');</script>
    曖昧マッチ有効時は OCR 由来の揺れを補正した正規化結果を返すことがあります
        （例: <code>C0DE -&gt; CODE</code>, 全角英数字/記号の正規化など）。
  </div>
+</dd>
+<dt><a href="com/nefrock/edgeocr/CropDetectionFilter.CropSpec.html#matchMode" class="member-name-link">matchMode</a> - Variable in class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/CropDetectionFilter.CropSpec.html" title="class in com.nefrock.edgeocr">CropDetectionFilter.CropSpec</a></dt>
+<dd>
+<div class="block">範囲に対する検出の選び方</div>
 </dd>
 <dt><a href="com/nefrock/edgeocr/BarcodeFormat.html#MatrixCodes" class="member-name-link">MatrixCodes</a> - Enum constant in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/BarcodeFormat.html" title="enum class in com.nefrock.edgeocr">BarcodeFormat</a></dt>
 <dd>
@@ -1302,6 +1320,11 @@ loadScripts(document, 'script');</script>
 <dt><a href="com/nefrock/edgeocr/BarcodeFormat.html#RMQRCode" class="member-name-link">RMQRCode</a> - Enum constant in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/BarcodeFormat.html" title="enum class in com.nefrock.edgeocr">BarcodeFormat</a></dt>
 <dd>
 <div class="block">長方形の Micro QR コード</div>
+</dd>
+<dt><a href="com/nefrock/edgeocr/RoiMatchMode.html" class="type-name-link" title="enum class in com.nefrock.edgeocr">RoiMatchMode</a> - Enum Class in <a href="com/nefrock/edgeocr/package-summary.html">com.nefrock.edgeocr</a></dt>
+<dd>
+<div class="block"><a href="com/nefrock/edgeocr/CropDetectionFilter.html" title="class in com.nefrock.edgeocr"><code>CropDetectionFilter</code></a> のテキストの範囲ごとに、どの検出をその範囲の候補にするかを指定する。
+ 判定は範囲によるクリップや水平方向の結合より前に、元の検出に対して行う。</div>
 </dd>
 <dt><a href="com/nefrock/edgeocr/Rotation.html#Rotate0" class="member-name-link">Rotate0</a> - Enum constant in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/Rotation.html" title="enum class in com.nefrock.edgeocr">Rotation</a></dt>
 <dd>
@@ -1971,6 +1994,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns the enum constant of this class with the specified name.</div>
 </dd>
+<dt><a href="com/nefrock/edgeocr/RoiMatchMode.html#valueOf(java.lang.String)" class="member-name-link">valueOf(String)</a> - Static method in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/RoiMatchMode.html" title="enum class in com.nefrock.edgeocr">RoiMatchMode</a></dt>
+<dd>
+<div class="block">Returns the enum constant of this class with the specified name.</div>
+</dd>
 <dt><a href="com/nefrock/edgeocr/Rotation.html#valueOf(java.lang.String)" class="member-name-link">valueOf(String)</a> - Static method in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/Rotation.html" title="enum class in com.nefrock.edgeocr">Rotation</a></dt>
 <dd>
 <div class="block">Returns the enum constant of this class with the specified name.</div>
@@ -2029,6 +2056,11 @@ the order they are declared.</div>
 the order they are declared.</div>
 </dd>
 <dt><a href="com/nefrock/edgeocr/FuzzySearch.WeightType.html#values()" class="member-name-link">values()</a> - Static method in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/FuzzySearch.WeightType.html" title="enum class in com.nefrock.edgeocr">FuzzySearch.WeightType</a></dt>
+<dd>
+<div class="block">Returns an array containing the constants of this enum class, in
+the order they are declared.</div>
+</dd>
+<dt><a href="com/nefrock/edgeocr/RoiMatchMode.html#values()" class="member-name-link">values()</a> - Static method in enum class com.nefrock.edgeocr.<a href="com/nefrock/edgeocr/RoiMatchMode.html" title="enum class in com.nefrock.edgeocr">RoiMatchMode</a></dt>
 <dd>
 <div class="block">Returns an array containing the constants of this enum class, in
 the order they are declared.</div>
